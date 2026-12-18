@@ -1,0 +1,10 @@
+reference,value_date,amount,currency,description
+PAY-001,2026-01-10,100.00,GBP,Invoice 1001
+PAY-002,2026-01-10,250.50,GBP,Invoice 1002
+PAY-003,2026-01-11,75.00,GBP,Card refund
+PAY-004,2026-01-12,999.99,GBP,Unknown credit
+PAY-006,2026-01-12,10.00,GBP,Duplicate a
+PAY-006,2026-01-12,10.00,GBP,Duplicate b
+ pay-007 ,2026-01-13,"1,200.00",gbp,"Supplier, Ltd"
+BAD-ROW-ONLY-TWO-FIELDS,2026-01-13
+PAY-008,not-a-date,10.00,GBP,Bad date

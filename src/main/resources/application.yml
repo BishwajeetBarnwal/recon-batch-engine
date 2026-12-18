@@ -1,0 +1,30 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: recon-batch-engine
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:5432/recon
+    username: ${DB_USER:recon}
+    password: ${DB_PASSWORD:recon}
+  batch:
+    job:
+      enabled: false          # runs are started through the REST API, not at start-up
+    jdbc:
+      initialize-schema: always
+  mvc:
+    problemdetails:
+      enabled: true
+
+recon:
+  chunk-size: 500
+  skip-limit: 100
+  date-tolerance-days: 2
+  report-dir: ${REPORT_DIR:./reports}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
